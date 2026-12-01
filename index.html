@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Score</title>
+</head>
+<body>
+    <div class="total-container">
+        <h1 class="main-title">HOME</h1>
+        <div>
+            <div class="score-container">
+                <p class="scores" id="home-score"></p>
+            </div>
+            <div class="button-container">
+                <button id="plus-one-El" onclick="addOneHome()">+1</button>
+                <button id="plus-two-El" onclick="addTwoHome()">+2</button>
+                <button id="plus-three-El" onclick="addThreeHome()">+3</button>
+            </div>
+        </div>
+    </div>
+    <div class="total-container">
+        <h1 class="main-title">AWAY</h1>
+        <div>
+            <div class="score-container">
+                <p class="scores" id="away-score"></p>
+            </div>
+            <div class="button-container">
+                <button id="plus-one-El" onclick="addOneAway()">+1</button>
+                <button id="plus-two-El" onclick="addTwoAway()">+2</button>
+                <button id="plus-three-El" onclick="addThreeAway()">+3</button>
+            </div>
+            
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
